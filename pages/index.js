@@ -1,12 +1,10 @@
-import Head from 'next/head';
 import SEO from '../components/seo';
 import Layout, { siteTitle } from '../components/layout';
 import utilStyles from '../styles/utils.module.css';
 import { getSortedPostsData } from '../lib/posts';
 import Link from 'next/link';
 import Date from '../components/date';
-
-const siteUrl = "https://tudominio.com";
+import { siteUrl, defaultOGImage } from '../lib/config';
 
 export async function getStaticProps() {
   const allPostsData = getSortedPostsData();
@@ -20,11 +18,12 @@ export async function getStaticProps() {
 export default function Home({ allPostsData }) {
   return (
     <Layout home>
-        <SEO
-          title="Miki Blog | Next.js y Desarrollo Web"
-          description="Blog sobre Next.js, SEO y desarrollo web moderno"
-          url="https://tudominio.com"
-        />
+      <SEO
+        title={siteTitle}
+        description="Blog de Next.js con ejemplos de pre-rendering, SSG, SSR y SEO técnico para desarrolladores."
+        url={siteUrl}
+        image={defaultOGImage}
+      />
 
       <section className={utilStyles.headingMd}>
         <p>[Our Introduction]</p>

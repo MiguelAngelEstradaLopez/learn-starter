@@ -1,6 +1,5 @@
 import { getSortedPostsData } from '../lib/posts';
-
-const siteUrl = 'https://tudominio.com';
+import { siteUrl } from '../lib/config';
 
 function generateSiteMap(posts) {
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -23,7 +22,6 @@ function generateSiteMap(posts) {
 
 export async function getServerSideProps({ res }) {
   const posts = getSortedPostsData();
-
   const sitemap = generateSiteMap(posts);
 
   res.setHeader('Content-Type', 'text/xml');
@@ -35,4 +33,6 @@ export async function getServerSideProps({ res }) {
   };
 }
 
-export default function Sitemap() {}
+export default function Sitemap() {
+  return null;
+}

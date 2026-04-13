@@ -5,14 +5,14 @@ import utilStyles from '../styles/utils.module.css';
 import Link from 'next/link';
 
 const name = 'Miki';
-export const siteTitle = 'Next.js Sample Website';
+export const siteTitle = 'Miki Blog';
 
 export default function Layout({ children, home }) {
   return (
     <div className={styles.container}>
       <Head>
         {/* SOLO cosas globales que NO cambian */}
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/img/pngwing.png" type="image/png" />
       </Head>
 
       <header className={styles.header}>

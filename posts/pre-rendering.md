@@ -1,6 +1,8 @@
 ---
-title: 'Two Forms of Pre-rendering'
+title: 'Static Generation vs SSR en Next.js (Guía completa)'
 date: '2020-01-01'
+description: 'Descubre cuándo usar Static Generation y cuándo usar Server-side Rendering en Next.js, con ejemplos claros y ventajas clave.'
+coverImage: '/img/og-default.png'
 ---
  
 Next.js has two forms of pre-rendering: **Static Generation** and **Server-side Rendering**. The difference is in **when** it generates the HTML for a page.

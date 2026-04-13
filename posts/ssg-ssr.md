@@ -1,6 +1,8 @@
 ---
-title: 'When to Use Static Generation v.s. Server-side Rendering'
+title: '¿Cuándo usar Static Generation vs Server-side Rendering en Next.js?'
 date: '2020-01-02'
+description: 'Recomendaciones claras sobre cuándo elegir Static Generation o Server-side Rendering en Next.js según tu tipo de página y frecuencia de actualización.'
+coverImage: '/img/og-default.png'
 ---
  
 We recommend using **Static Generation** (with and without data) whenever possible because your page can be built once and served by CDN, which makes it much faster than having a server render the page on every request.
