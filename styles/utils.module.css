@@ -1,0 +1,69 @@
+.heading2Xl {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.02rem;
+  margin: 1rem 0;
+  color: #f8fafc;
+}
+ 
+.headingXl {
+  font-size: 2rem;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.05rem;
+  margin: 1rem 0;
+}
+ 
+.headingLg {
+  font-size: 1.6rem;
+  margin: 2rem 0 1rem;
+  color: #cbd5f5;
+}
+ 
+.headingMd {
+  font-size: 1.1rem;
+  color: #94a3b8;
+}
+ 
+.borderCircle {
+  border-radius: 9999px;
+}
+ 
+.colorInherit {
+  color: inherit;
+}
+ 
+.padding1px {
+  padding-top: 1px;
+}
+ 
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+ 
+.listItem {
+  margin: 0 0 1.5rem;
+  padding: 1.2rem 1.2rem;
+  border-radius: 14px;
+  background: #1e293b;
+  transition: all 0.25s ease;
+}
+
+.listItem:hover {
+  transform: translateY(-3px);
+  background: #334155;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.lightText {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.borderCircle {
+  border-radius: 9999px;
+  border: 3px solid #334155;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
